@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T22:51:50.511857+02:00",
+  "generated": "2027-01-01T12:57:35.654258+02:00",
   "source": "tomtom_historic_model",
   "note": "TomTom-ов изгладен профил, не собствено събрани данни. Не хваща еднократни инциденти (срутвания, ПТП).",
   "points": [
@@ -47,7 +47,7 @@
       "direction": "south_Kulata",
       "weekday": "Пон",
       "hour": 5,
-      "hist_s": 1962,
+      "hist_s": 1961,
       "free_s": 1928,
       "delay_min": 0.6
     },
@@ -55,7 +55,7 @@
       "direction": "south_Kulata",
       "weekday": "Пон",
       "hour": 6,
-      "hist_s": 1997,
+      "hist_s": 1996,
       "free_s": 1929,
       "delay_min": 1.1
     },
@@ -71,7 +71,7 @@
       "direction": "south_Kulata",
       "weekday": "Пон",
       "hour": 8,
-      "hist_s": 2128,
+      "hist_s": 2127,
       "free_s": 1933,
       "delay_min": 3.2
     },
@@ -79,87 +79,87 @@
       "direction": "south_Kulata",
       "weekday": "Пон",
       "hour": 9,
-      "hist_s": 2165,
+      "hist_s": 2161,
       "free_s": 1928,
-      "delay_min": 4.0
+      "delay_min": 3.9
     },
     {
       "direction": "south_Kulata",
       "weekday": "Пон",
       "hour": 10,
-      "hist_s": 2213,
-      "free_s": 1927,
-      "delay_min": 4.8
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Пон",
-      "hour": 11,
-      "hist_s": 2260,
-      "free_s": 1927,
-      "delay_min": 5.5
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Пон",
-      "hour": 12,
-      "hist_s": 2269,
-      "free_s": 1927,
-      "delay_min": 5.7
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Пон",
-      "hour": 13,
-      "hist_s": 2249,
-      "free_s": 1927,
-      "delay_min": 5.4
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Пон",
-      "hour": 14,
-      "hist_s": 2241,
-      "free_s": 1927,
-      "delay_min": 5.2
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Пон",
-      "hour": 15,
-      "hist_s": 2231,
-      "free_s": 1927,
-      "delay_min": 5.1
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Пон",
-      "hour": 16,
-      "hist_s": 2210,
+      "hist_s": 2207,
       "free_s": 1927,
       "delay_min": 4.7
     },
     {
       "direction": "south_Kulata",
       "weekday": "Пон",
-      "hour": 17,
-      "hist_s": 2166,
+      "hour": 11,
+      "hist_s": 2252,
       "free_s": 1927,
-      "delay_min": 4.0
+      "delay_min": 5.4
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Пон",
+      "hour": 12,
+      "hist_s": 2259,
+      "free_s": 1927,
+      "delay_min": 5.5
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Пон",
+      "hour": 13,
+      "hist_s": 2239,
+      "free_s": 1927,
+      "delay_min": 5.2
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Пон",
+      "hour": 14,
+      "hist_s": 2233,
+      "free_s": 1927,
+      "delay_min": 5.1
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Пон",
+      "hour": 15,
+      "hist_s": 2224,
+      "free_s": 1927,
+      "delay_min": 5.0
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Пон",
+      "hour": 16,
+      "hist_s": 2204,
+      "free_s": 1927,
+      "delay_min": 4.6
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Пон",
+      "hour": 17,
+      "hist_s": 2163,
+      "free_s": 1927,
+      "delay_min": 3.9
     },
     {
       "direction": "south_Kulata",
       "weekday": "Пон",
       "hour": 18,
-      "hist_s": 2112,
+      "hist_s": 2110,
       "free_s": 1927,
-      "delay_min": 3.1
+      "delay_min": 3.0
     },
     {
       "direction": "south_Kulata",
       "weekday": "Пон",
       "hour": 19,
-      "hist_s": 2062,
+      "hist_s": 2060,
       "free_s": 1927,
       "delay_min": 2.2
     },
@@ -167,9 +167,9 @@
       "direction": "south_Kulata",
       "weekday": "Пон",
       "hour": 20,
-      "hist_s": 2021,
+      "hist_s": 2019,
       "free_s": 1927,
-      "delay_min": 1.6
+      "delay_min": 1.5
     },
     {
       "direction": "south_Kulata",
@@ -231,78 +231,54 @@
       "direction": "south_Kulata",
       "weekday": "Вт",
       "hour": 4,
-      "hist_s": 1945,
+      "hist_s": 1943,
       "free_s": 1928,
-      "delay_min": 0.3
+      "delay_min": 0.2
     },
     {
       "direction": "south_Kulata",
       "weekday": "Вт",
       "hour": 5,
-      "hist_s": 1954,
+      "hist_s": 1960,
       "free_s": 1928,
-      "delay_min": 0.4
+      "delay_min": 0.5
     },
     {
       "direction": "south_Kulata",
       "weekday": "Вт",
       "hour": 6,
-      "hist_s": 1984,
+      "hist_s": 1999,
       "free_s": 1929,
-      "delay_min": 0.9
+      "delay_min": 1.2
     },
     {
       "direction": "south_Kulata",
       "weekday": "Вт",
       "hour": 7,
-      "hist_s": 2050,
+      "hist_s": 2044,
       "free_s": 1932,
-      "delay_min": 2.0
+      "delay_min": 1.9
     },
     {
       "direction": "south_Kulata",
       "weekday": "Вт",
       "hour": 8,
-      "hist_s": 2092,
+      "hist_s": 2084,
       "free_s": 1932,
-      "delay_min": 2.7
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Вт",
-      "hour": 9,
-      "hist_s": 2081,
-      "free_s": 1929,
       "delay_min": 2.5
     },
     {
       "direction": "south_Kulata",
       "weekday": "Вт",
+      "hour": 9,
+      "hist_s": 2071,
+      "free_s": 1929,
+      "delay_min": 2.4
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Вт",
       "hour": 10,
-      "hist_s": 2058,
-      "free_s": 1928,
-      "delay_min": 2.2
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Вт",
-      "hour": 11,
-      "hist_s": 2064,
-      "free_s": 1928,
-      "delay_min": 2.3
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Вт",
-      "hour": 12,
-      "hist_s": 2057,
-      "free_s": 1928,
-      "delay_min": 2.1
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Вт",
-      "hour": 13,
       "hist_s": 2051,
       "free_s": 1928,
       "delay_min": 2.0
@@ -310,23 +286,7 @@
     {
       "direction": "south_Kulata",
       "weekday": "Вт",
-      "hour": 14,
-      "hist_s": 2052,
-      "free_s": 1928,
-      "delay_min": 2.1
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Вт",
-      "hour": 15,
-      "hist_s": 2055,
-      "free_s": 1928,
-      "delay_min": 2.1
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Вт",
-      "hour": 16,
+      "hour": 11,
       "hist_s": 2057,
       "free_s": 1928,
       "delay_min": 2.1
@@ -334,15 +294,23 @@
     {
       "direction": "south_Kulata",
       "weekday": "Вт",
-      "hour": 17,
-      "hist_s": 2062,
+      "hour": 12,
+      "hist_s": 2052,
       "free_s": 1928,
-      "delay_min": 2.2
+      "delay_min": 2.1
     },
     {
       "direction": "south_Kulata",
       "weekday": "Вт",
-      "hour": 18,
+      "hour": 13,
+      "hist_s": 2047,
+      "free_s": 1928,
+      "delay_min": 2.0
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Вт",
+      "hour": 14,
       "hist_s": 2048,
       "free_s": 1928,
       "delay_min": 2.0
@@ -350,25 +318,57 @@
     {
       "direction": "south_Kulata",
       "weekday": "Вт",
-      "hour": 19,
-      "hist_s": 2009,
+      "hour": 15,
+      "hist_s": 2051,
       "free_s": 1928,
-      "delay_min": 1.4
+      "delay_min": 2.0
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Вт",
+      "hour": 16,
+      "hist_s": 2050,
+      "free_s": 1928,
+      "delay_min": 2.0
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Вт",
+      "hour": 17,
+      "hist_s": 2055,
+      "free_s": 1928,
+      "delay_min": 2.1
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Вт",
+      "hour": 18,
+      "hist_s": 2042,
+      "free_s": 1928,
+      "delay_min": 1.9
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Вт",
+      "hour": 19,
+      "hist_s": 2007,
+      "free_s": 1927,
+      "delay_min": 1.3
     },
     {
       "direction": "south_Kulata",
       "weekday": "Вт",
       "hour": 20,
-      "hist_s": 1993,
-      "free_s": 1928,
+      "hist_s": 1990,
+      "free_s": 1927,
       "delay_min": 1.1
     },
     {
       "direction": "south_Kulata",
       "weekday": "Вт",
       "hour": 21,
-      "hist_s": 1968,
-      "free_s": 1928,
+      "hist_s": 1966,
+      "free_s": 1927,
       "delay_min": 0.7
     },
     {
@@ -439,39 +439,39 @@
       "direction": "south_Kulata",
       "weekday": "Ср",
       "hour": 6,
-      "hist_s": 1981,
+      "hist_s": 1980,
       "free_s": 1929,
-      "delay_min": 0.9
+      "delay_min": 0.8
     },
     {
       "direction": "south_Kulata",
       "weekday": "Ср",
       "hour": 7,
-      "hist_s": 2032,
-      "free_s": 1932,
+      "hist_s": 2035,
+      "free_s": 1931,
       "delay_min": 1.7
     },
     {
       "direction": "south_Kulata",
       "weekday": "Ср",
       "hour": 8,
-      "hist_s": 2068,
-      "free_s": 1932,
+      "hist_s": 2071,
+      "free_s": 1931,
       "delay_min": 2.3
     },
     {
       "direction": "south_Kulata",
       "weekday": "Ср",
       "hour": 9,
-      "hist_s": 2068,
+      "hist_s": 2073,
       "free_s": 1929,
-      "delay_min": 2.3
+      "delay_min": 2.4
     },
     {
       "direction": "south_Kulata",
       "weekday": "Ср",
       "hour": 10,
-      "hist_s": 2059,
+      "hist_s": 2058,
       "free_s": 1928,
       "delay_min": 2.2
     },
@@ -479,7 +479,7 @@
       "direction": "south_Kulata",
       "weekday": "Ср",
       "hour": 11,
-      "hist_s": 2065,
+      "hist_s": 2064,
       "free_s": 1928,
       "delay_min": 2.3
     },
@@ -487,46 +487,6 @@
       "direction": "south_Kulata",
       "weekday": "Ср",
       "hour": 12,
-      "hist_s": 2057,
-      "free_s": 1928,
-      "delay_min": 2.1
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Ср",
-      "hour": 13,
-      "hist_s": 2049,
-      "free_s": 1928,
-      "delay_min": 2.0
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Ср",
-      "hour": 14,
-      "hist_s": 2051,
-      "free_s": 1928,
-      "delay_min": 2.0
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Ср",
-      "hour": 15,
-      "hist_s": 2052,
-      "free_s": 1928,
-      "delay_min": 2.1
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Ср",
-      "hour": 16,
-      "hist_s": 2053,
-      "free_s": 1928,
-      "delay_min": 2.1
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Ср",
-      "hour": 17,
       "hist_s": 2055,
       "free_s": 1928,
       "delay_min": 2.1
@@ -534,33 +494,73 @@
     {
       "direction": "south_Kulata",
       "weekday": "Ср",
-      "hour": 18,
-      "hist_s": 2037,
+      "hour": 13,
+      "hist_s": 2047,
       "free_s": 1928,
-      "delay_min": 1.8
+      "delay_min": 2.0
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Ср",
+      "hour": 14,
+      "hist_s": 2050,
+      "free_s": 1928,
+      "delay_min": 2.0
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Ср",
+      "hour": 15,
+      "hist_s": 2051,
+      "free_s": 1928,
+      "delay_min": 2.0
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Ср",
+      "hour": 16,
+      "hist_s": 2050,
+      "free_s": 1928,
+      "delay_min": 2.0
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Ср",
+      "hour": 17,
+      "hist_s": 2047,
+      "free_s": 1928,
+      "delay_min": 2.0
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Ср",
+      "hour": 18,
+      "hist_s": 2031,
+      "free_s": 1927,
+      "delay_min": 1.7
     },
     {
       "direction": "south_Kulata",
       "weekday": "Ср",
       "hour": 19,
-      "hist_s": 1998,
-      "free_s": 1928,
-      "delay_min": 1.2
+      "hist_s": 1994,
+      "free_s": 1927,
+      "delay_min": 1.1
     },
     {
       "direction": "south_Kulata",
       "weekday": "Ср",
       "hour": 20,
-      "hist_s": 1981,
-      "free_s": 1928,
-      "delay_min": 0.9
+      "hist_s": 1978,
+      "free_s": 1927,
+      "delay_min": 0.8
     },
     {
       "direction": "south_Kulata",
       "weekday": "Ср",
       "hour": 21,
-      "hist_s": 1961,
-      "free_s": 1928,
+      "hist_s": 1960,
+      "free_s": 1927,
       "delay_min": 0.6
     },
     {
@@ -615,7 +615,7 @@
       "direction": "south_Kulata",
       "weekday": "Чет",
       "hour": 4,
-      "hist_s": 1945,
+      "hist_s": 1944,
       "free_s": 1928,
       "delay_min": 0.3
     },
@@ -632,38 +632,38 @@
       "weekday": "Чет",
       "hour": 6,
       "hist_s": 1989,
-      "free_s": 1930,
+      "free_s": 1929,
       "delay_min": 1.0
     },
     {
       "direction": "south_Kulata",
       "weekday": "Чет",
       "hour": 7,
-      "hist_s": 2056,
-      "free_s": 1933,
-      "delay_min": 2.0
+      "hist_s": 2058,
+      "free_s": 1931,
+      "delay_min": 2.1
     },
     {
       "direction": "south_Kulata",
       "weekday": "Чет",
       "hour": 8,
-      "hist_s": 2108,
+      "hist_s": 2111,
       "free_s": 1932,
-      "delay_min": 2.9
+      "delay_min": 3.0
     },
     {
       "direction": "south_Kulata",
       "weekday": "Чет",
       "hour": 9,
-      "hist_s": 2108,
-      "free_s": 1929,
+      "hist_s": 2109,
+      "free_s": 1930,
       "delay_min": 3.0
     },
     {
       "direction": "south_Kulata",
       "weekday": "Чет",
       "hour": 10,
-      "hist_s": 2102,
+      "hist_s": 2105,
       "free_s": 1929,
       "delay_min": 2.9
     },
@@ -671,23 +671,23 @@
       "direction": "south_Kulata",
       "weekday": "Чет",
       "hour": 11,
-      "hist_s": 2114,
-      "free_s": 1928,
+      "hist_s": 2115,
+      "free_s": 1929,
       "delay_min": 3.1
     },
     {
       "direction": "south_Kulata",
       "weekday": "Чет",
       "hour": 12,
-      "hist_s": 2097,
-      "free_s": 1928,
+      "hist_s": 2095,
+      "free_s": 1929,
       "delay_min": 2.8
     },
     {
       "direction": "south_Kulata",
       "weekday": "Чет",
       "hour": 13,
-      "hist_s": 2081,
+      "hist_s": 2076,
       "free_s": 1928,
       "delay_min": 2.5
     },
@@ -695,6 +695,14 @@
       "direction": "south_Kulata",
       "weekday": "Чет",
       "hour": 14,
+      "hist_s": 2078,
+      "free_s": 1928,
+      "delay_min": 2.5
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Чет",
+      "hour": 15,
       "hist_s": 2082,
       "free_s": 1928,
       "delay_min": 2.6
@@ -702,17 +710,9 @@
     {
       "direction": "south_Kulata",
       "weekday": "Чет",
-      "hour": 15,
-      "hist_s": 2083,
-      "free_s": 1929,
-      "delay_min": 2.6
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Чет",
       "hour": 16,
-      "hist_s": 2079,
-      "free_s": 1929,
+      "hist_s": 2080,
+      "free_s": 1928,
       "delay_min": 2.5
     },
     {
@@ -727,32 +727,32 @@
       "direction": "south_Kulata",
       "weekday": "Чет",
       "hour": 18,
-      "hist_s": 2040,
+      "hist_s": 2038,
       "free_s": 1928,
-      "delay_min": 1.9
+      "delay_min": 1.8
     },
     {
       "direction": "south_Kulata",
       "weekday": "Чет",
       "hour": 19,
-      "hist_s": 2004,
+      "hist_s": 2002,
       "free_s": 1928,
-      "delay_min": 1.3
+      "delay_min": 1.2
     },
     {
       "direction": "south_Kulata",
       "weekday": "Чет",
       "hour": 20,
-      "hist_s": 1985,
-      "free_s": 1928,
+      "hist_s": 1983,
+      "free_s": 1927,
       "delay_min": 0.9
     },
     {
       "direction": "south_Kulata",
       "weekday": "Чет",
       "hour": 21,
-      "hist_s": 1964,
-      "free_s": 1928,
+      "hist_s": 1963,
+      "free_s": 1927,
       "delay_min": 0.6
     },
     {
@@ -815,7 +815,7 @@
       "direction": "south_Kulata",
       "weekday": "Пет",
       "hour": 5,
-      "hist_s": 1953,
+      "hist_s": 1952,
       "free_s": 1928,
       "delay_min": 0.4
     },
@@ -823,7 +823,7 @@
       "direction": "south_Kulata",
       "weekday": "Пет",
       "hour": 6,
-      "hist_s": 1979,
+      "hist_s": 1978,
       "free_s": 1929,
       "delay_min": 0.8
     },
@@ -831,119 +831,119 @@
       "direction": "south_Kulata",
       "weekday": "Пет",
       "hour": 7,
-      "hist_s": 2034,
-      "free_s": 1932,
+      "hist_s": 2033,
+      "free_s": 1931,
       "delay_min": 1.7
     },
     {
       "direction": "south_Kulata",
       "weekday": "Пет",
       "hour": 8,
-      "hist_s": 2093,
-      "free_s": 1932,
-      "delay_min": 2.7
+      "hist_s": 2089,
+      "free_s": 1931,
+      "delay_min": 2.6
     },
     {
       "direction": "south_Kulata",
       "weekday": "Пет",
       "hour": 9,
-      "hist_s": 2104,
-      "free_s": 1929,
-      "delay_min": 2.9
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Пет",
-      "hour": 10,
-      "hist_s": 2110,
-      "free_s": 1929,
-      "delay_min": 3.0
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Пет",
-      "hour": 11,
-      "hist_s": 2124,
-      "free_s": 1928,
-      "delay_min": 3.3
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Пет",
-      "hour": 12,
-      "hist_s": 2110,
-      "free_s": 1928,
-      "delay_min": 3.0
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Пет",
-      "hour": 13,
       "hist_s": 2097,
-      "free_s": 1928,
+      "free_s": 1929,
       "delay_min": 2.8
     },
     {
       "direction": "south_Kulata",
       "weekday": "Пет",
-      "hour": 14,
-      "hist_s": 2099,
+      "hour": 10,
+      "hist_s": 2103,
       "free_s": 1928,
       "delay_min": 2.9
     },
     {
       "direction": "south_Kulata",
       "weekday": "Пет",
-      "hour": 15,
-      "hist_s": 2109,
-      "free_s": 1928,
-      "delay_min": 3.0
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Пет",
-      "hour": 16,
-      "hist_s": 2113,
+      "hour": 11,
+      "hist_s": 2115,
       "free_s": 1928,
       "delay_min": 3.1
     },
     {
       "direction": "south_Kulata",
       "weekday": "Пет",
-      "hour": 17,
-      "hist_s": 2123,
+      "hour": 12,
+      "hist_s": 2100,
       "free_s": 1928,
-      "delay_min": 3.2
+      "delay_min": 2.9
     },
     {
       "direction": "south_Kulata",
       "weekday": "Пет",
-      "hour": 18,
-      "hist_s": 2120,
-      "free_s": 1928,
-      "delay_min": 3.2
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Пет",
-      "hour": 19,
-      "hist_s": 2089,
+      "hour": 13,
+      "hist_s": 2088,
       "free_s": 1928,
       "delay_min": 2.7
     },
     {
       "direction": "south_Kulata",
       "weekday": "Пет",
-      "hour": 20,
-      "hist_s": 2040,
+      "hour": 14,
+      "hist_s": 2092,
       "free_s": 1927,
-      "delay_min": 1.9
+      "delay_min": 2.8
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Пет",
+      "hour": 15,
+      "hist_s": 2104,
+      "free_s": 1927,
+      "delay_min": 3.0
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Пет",
+      "hour": 16,
+      "hist_s": 2107,
+      "free_s": 1928,
+      "delay_min": 3.0
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Пет",
+      "hour": 17,
+      "hist_s": 2116,
+      "free_s": 1928,
+      "delay_min": 3.1
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Пет",
+      "hour": 18,
+      "hist_s": 2110,
+      "free_s": 1928,
+      "delay_min": 3.0
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Пет",
+      "hour": 19,
+      "hist_s": 2079,
+      "free_s": 1927,
+      "delay_min": 2.5
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Пет",
+      "hour": 20,
+      "hist_s": 2033,
+      "free_s": 1927,
+      "delay_min": 1.8
     },
     {
       "direction": "south_Kulata",
       "weekday": "Пет",
       "hour": 21,
-      "hist_s": 1989,
+      "hist_s": 1986,
       "free_s": 1927,
       "delay_min": 1.0
     },
@@ -1000,38 +1000,38 @@
       "weekday": "Съб",
       "hour": 4,
       "hist_s": 1950,
-      "free_s": 1928,
+      "free_s": 1927,
       "delay_min": 0.4
     },
     {
       "direction": "south_Kulata",
       "weekday": "Съб",
       "hour": 5,
-      "hist_s": 1965,
-      "free_s": 1928,
+      "hist_s": 1963,
+      "free_s": 1927,
       "delay_min": 0.6
     },
     {
       "direction": "south_Kulata",
       "weekday": "Съб",
       "hour": 6,
-      "hist_s": 1995,
-      "free_s": 1928,
+      "hist_s": 1994,
+      "free_s": 1927,
       "delay_min": 1.1
     },
     {
       "direction": "south_Kulata",
       "weekday": "Съб",
       "hour": 7,
-      "hist_s": 2079,
-      "free_s": 1928,
+      "hist_s": 2078,
+      "free_s": 1927,
       "delay_min": 2.5
     },
     {
       "direction": "south_Kulata",
       "weekday": "Съб",
       "hour": 8,
-      "hist_s": 2139,
+      "hist_s": 2134,
       "free_s": 1927,
       "delay_min": 3.5
     },
@@ -1039,17 +1039,17 @@
       "direction": "south_Kulata",
       "weekday": "Съб",
       "hour": 9,
-      "hist_s": 2123,
-      "free_s": 1927,
-      "delay_min": 3.3
+      "hist_s": 2112,
+      "free_s": 1926,
+      "delay_min": 3.1
     },
     {
       "direction": "south_Kulata",
       "weekday": "Съб",
       "hour": 10,
-      "hist_s": 2124,
-      "free_s": 1927,
-      "delay_min": 3.3
+      "hist_s": 2120,
+      "free_s": 1926,
+      "delay_min": 3.2
     },
     {
       "direction": "south_Kulata",
@@ -1063,39 +1063,39 @@
       "direction": "south_Kulata",
       "weekday": "Съб",
       "hour": 12,
-      "hist_s": 2124,
+      "hist_s": 2129,
       "free_s": 1927,
-      "delay_min": 3.3
+      "delay_min": 3.4
     },
     {
       "direction": "south_Kulata",
       "weekday": "Съб",
       "hour": 13,
-      "hist_s": 2110,
+      "hist_s": 2115,
       "free_s": 1927,
-      "delay_min": 3.0
+      "delay_min": 3.1
     },
     {
       "direction": "south_Kulata",
       "weekday": "Съб",
       "hour": 14,
-      "hist_s": 2105,
+      "hist_s": 2112,
+      "free_s": 1927,
+      "delay_min": 3.1
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Съб",
+      "hour": 15,
+      "hist_s": 2104,
       "free_s": 1927,
       "delay_min": 3.0
     },
     {
       "direction": "south_Kulata",
       "weekday": "Съб",
-      "hour": 15,
-      "hist_s": 2100,
-      "free_s": 1927,
-      "delay_min": 2.9
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Съб",
       "hour": 16,
-      "hist_s": 2089,
+      "hist_s": 2091,
       "free_s": 1927,
       "delay_min": 2.7
     },
@@ -1103,7 +1103,7 @@
       "direction": "south_Kulata",
       "weekday": "Съб",
       "hour": 17,
-      "hist_s": 2072,
+      "hist_s": 2071,
       "free_s": 1927,
       "delay_min": 2.4
     },
@@ -1119,24 +1119,24 @@
       "direction": "south_Kulata",
       "weekday": "Съб",
       "hour": 19,
-      "hist_s": 2008,
+      "hist_s": 2007,
       "free_s": 1927,
-      "delay_min": 1.4
+      "delay_min": 1.3
     },
     {
       "direction": "south_Kulata",
       "weekday": "Съб",
       "hour": 20,
-      "hist_s": 1989,
-      "free_s": 1928,
+      "hist_s": 1988,
+      "free_s": 1927,
       "delay_min": 1.0
     },
     {
       "direction": "south_Kulata",
       "weekday": "Съб",
       "hour": 21,
-      "hist_s": 1969,
-      "free_s": 1928,
+      "hist_s": 1968,
+      "free_s": 1927,
       "delay_min": 0.7
     },
     {
@@ -1192,101 +1192,77 @@
       "weekday": "Нед",
       "hour": 4,
       "hist_s": 1943,
-      "free_s": 1928,
-      "delay_min": 0.2
+      "free_s": 1927,
+      "delay_min": 0.3
     },
     {
       "direction": "south_Kulata",
       "weekday": "Нед",
       "hour": 5,
       "hist_s": 1946,
-      "free_s": 1928,
+      "free_s": 1927,
       "delay_min": 0.3
     },
     {
       "direction": "south_Kulata",
       "weekday": "Нед",
       "hour": 6,
-      "hist_s": 1949,
-      "free_s": 1928,
-      "delay_min": 0.3
+      "hist_s": 1950,
+      "free_s": 1927,
+      "delay_min": 0.4
     },
     {
       "direction": "south_Kulata",
       "weekday": "Нед",
       "hour": 7,
-      "hist_s": 1965,
-      "free_s": 1928,
-      "delay_min": 0.6
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Нед",
-      "hour": 8,
-      "hist_s": 1972,
-      "free_s": 1928,
+      "hist_s": 1969,
+      "free_s": 1927,
       "delay_min": 0.7
     },
     {
       "direction": "south_Kulata",
       "weekday": "Нед",
+      "hour": 8,
+      "hist_s": 1977,
+      "free_s": 1927,
+      "delay_min": 0.8
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Нед",
       "hour": 9,
-      "hist_s": 1981,
-      "free_s": 1928,
+      "hist_s": 1983,
+      "free_s": 1927,
       "delay_min": 0.9
     },
     {
       "direction": "south_Kulata",
       "weekday": "Нед",
       "hour": 10,
-      "hist_s": 1992,
-      "free_s": 1928,
+      "hist_s": 1990,
+      "free_s": 1927,
       "delay_min": 1.1
     },
     {
       "direction": "south_Kulata",
       "weekday": "Нед",
       "hour": 11,
-      "hist_s": 2003,
-      "free_s": 1928,
+      "hist_s": 1998,
+      "free_s": 1927,
       "delay_min": 1.2
     },
     {
       "direction": "south_Kulata",
       "weekday": "Нед",
       "hour": 12,
-      "hist_s": 2003,
-      "free_s": 1928,
+      "hist_s": 1998,
+      "free_s": 1927,
       "delay_min": 1.2
     },
     {
       "direction": "south_Kulata",
       "weekday": "Нед",
       "hour": 13,
-      "hist_s": 2001,
-      "free_s": 1928,
-      "delay_min": 1.2
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Нед",
-      "hour": 14,
-      "hist_s": 2000,
-      "free_s": 1928,
-      "delay_min": 1.2
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Нед",
-      "hour": 15,
-      "hist_s": 1998,
-      "free_s": 1928,
-      "delay_min": 1.2
-    },
-    {
-      "direction": "south_Kulata",
-      "weekday": "Нед",
-      "hour": 16,
       "hist_s": 1996,
       "free_s": 1927,
       "delay_min": 1.1
@@ -1294,7 +1270,23 @@
     {
       "direction": "south_Kulata",
       "weekday": "Нед",
-      "hour": 17,
+      "hour": 14,
+      "hist_s": 1995,
+      "free_s": 1927,
+      "delay_min": 1.1
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Нед",
+      "hour": 15,
+      "hist_s": 1994,
+      "free_s": 1927,
+      "delay_min": 1.1
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Нед",
+      "hour": 16,
       "hist_s": 1992,
       "free_s": 1927,
       "delay_min": 1.1
@@ -1302,25 +1294,33 @@
     {
       "direction": "south_Kulata",
       "weekday": "Нед",
+      "hour": 17,
+      "hist_s": 1988,
+      "free_s": 1927,
+      "delay_min": 1.0
+    },
+    {
+      "direction": "south_Kulata",
+      "weekday": "Нед",
       "hour": 18,
-      "hist_s": 1985,
-      "free_s": 1928,
+      "hist_s": 1979,
+      "free_s": 1927,
       "delay_min": 0.9
     },
     {
       "direction": "south_Kulata",
       "weekday": "Нед",
       "hour": 19,
-      "hist_s": 1967,
-      "free_s": 1928,
+      "hist_s": 1966,
+      "free_s": 1927,
       "delay_min": 0.7
     },
     {
       "direction": "south_Kulata",
       "weekday": "Нед",
       "hour": 20,
-      "hist_s": 1960,
-      "free_s": 1928,
+      "hist_s": 1959,
+      "free_s": 1927,
       "delay_min": 0.5
     },
     {
@@ -1328,7 +1328,7 @@
       "weekday": "Нед",
       "hour": 21,
       "hist_s": 1951,
-      "free_s": 1928,
+      "free_s": 1927,
       "delay_min": 0.4
     },
     {
@@ -1391,7 +1391,7 @@
       "direction": "north_Sofia",
       "weekday": "Пон",
       "hour": 5,
-      "hist_s": 1933,
+      "hist_s": 1934,
       "free_s": 1892,
       "delay_min": 0.7
     },
@@ -1399,7 +1399,7 @@
       "direction": "north_Sofia",
       "weekday": "Пон",
       "hour": 6,
-      "hist_s": 1969,
+      "hist_s": 1970,
       "free_s": 1892,
       "delay_min": 1.3
     },
@@ -1408,22 +1408,22 @@
       "weekday": "Пон",
       "hour": 7,
       "hist_s": 1969,
-      "free_s": 1892,
+      "free_s": 1891,
       "delay_min": 1.3
     },
     {
       "direction": "north_Sofia",
       "weekday": "Пон",
       "hour": 8,
-      "hist_s": 1980,
+      "hist_s": 1979,
       "free_s": 1892,
-      "delay_min": 1.5
+      "delay_min": 1.4
     },
     {
       "direction": "north_Sofia",
       "weekday": "Пон",
       "hour": 9,
-      "hist_s": 1984,
+      "hist_s": 1983,
       "free_s": 1893,
       "delay_min": 1.5
     },
@@ -1431,7 +1431,7 @@
       "direction": "north_Sofia",
       "weekday": "Пон",
       "hour": 10,
-      "hist_s": 1996,
+      "hist_s": 1995,
       "free_s": 1893,
       "delay_min": 1.7
     },
@@ -1439,7 +1439,7 @@
       "direction": "north_Sofia",
       "weekday": "Пон",
       "hour": 11,
-      "hist_s": 2005,
+      "hist_s": 2004,
       "free_s": 1893,
       "delay_min": 1.9
     },
@@ -1447,7 +1447,7 @@
       "direction": "north_Sofia",
       "weekday": "Пон",
       "hour": 12,
-      "hist_s": 2003,
+      "hist_s": 2002,
       "free_s": 1893,
       "delay_min": 1.8
     },
@@ -1455,7 +1455,7 @@
       "direction": "north_Sofia",
       "weekday": "Пон",
       "hour": 13,
-      "hist_s": 2001,
+      "hist_s": 2000,
       "free_s": 1893,
       "delay_min": 1.8
     },
@@ -1463,23 +1463,23 @@
       "direction": "north_Sofia",
       "weekday": "Пон",
       "hour": 14,
-      "hist_s": 2003,
+      "hist_s": 2001,
+      "free_s": 1892,
+      "delay_min": 1.8
+    },
+    {
+      "direction": "north_Sofia",
+      "weekday": "Пон",
+      "hour": 15,
+      "hist_s": 2009,
       "free_s": 1892,
       "delay_min": 1.9
     },
     {
       "direction": "north_Sofia",
       "weekday": "Пон",
-      "hour": 15,
-      "hist_s": 2011,
-      "free_s": 1892,
-      "delay_min": 2.0
-    },
-    {
-      "direction": "north_Sofia",
-      "weekday": "Пон",
       "hour": 16,
-      "hist_s": 2026,
+      "hist_s": 2024,
       "free_s": 1892,
       "delay_min": 2.2
     },
@@ -1487,15 +1487,15 @@
       "direction": "north_Sofia",
       "weekday": "Пон",
       "hour": 17,
-      "hist_s": 2036,
-      "free_s": 1893,
+      "hist_s": 2034,
+      "free_s": 1892,
       "delay_min": 2.4
     },
     {
       "direction": "north_Sofia",
       "weekday": "Пон",
       "hour": 18,
-      "hist_s": 2012,
+      "hist_s": 2015,
       "free_s": 1893,
       "delay_min": 2.0
     },
@@ -1503,7 +1503,7 @@
       "direction": "north_Sofia",
       "weekday": "Пон",
       "hour": 19,
-      "hist_s": 1984,
+      "hist_s": 1982,
       "free_s": 1893,
       "delay_min": 1.5
     },
@@ -1511,7 +1511,7 @@
       "direction": "north_Sofia",
       "weekday": "Пон",
       "hour": 20,
-      "hist_s": 1964,
+      "hist_s": 1963,
       "free_s": 1893,
       "delay_min": 1.2
     },
@@ -1519,7 +1519,7 @@
       "direction": "north_Sofia",
       "weekday": "Пон",
       "hour": 21,
-      "hist_s": 1933,
+      "hist_s": 1932,
       "free_s": 1892,
       "delay_min": 0.7
     },
@@ -1583,7 +1583,7 @@
       "direction": "north_Sofia",
       "weekday": "Вт",
       "hour": 5,
-      "hist_s": 1937,
+      "hist_s": 1938,
       "free_s": 1892,
       "delay_min": 0.8
     },
@@ -1591,22 +1591,6 @@
       "direction": "north_Sofia",
       "weekday": "Вт",
       "hour": 6,
-      "hist_s": 1981,
-      "free_s": 1892,
-      "delay_min": 1.5
-    },
-    {
-      "direction": "north_Sofia",
-      "weekday": "Вт",
-      "hour": 7,
-      "hist_s": 1980,
-      "free_s": 1891,
-      "delay_min": 1.5
-    },
-    {
-      "direction": "north_Sofia",
-      "weekday": "Вт",
-      "hour": 8,
       "hist_s": 1983,
       "free_s": 1892,
       "delay_min": 1.5
@@ -1614,8 +1598,24 @@
     {
       "direction": "north_Sofia",
       "weekday": "Вт",
+      "hour": 7,
+      "hist_s": 1981,
+      "free_s": 1892,
+      "delay_min": 1.5
+    },
+    {
+      "direction": "north_Sofia",
+      "weekday": "Вт",
+      "hour": 8,
+      "hist_s": 1984,
+      "free_s": 1892,
+      "delay_min": 1.5
+    },
+    {
+      "direction": "north_Sofia",
+      "weekday": "Вт",
       "hour": 9,
-      "hist_s": 1982,
+      "hist_s": 1983,
       "free_s": 1892,
       "delay_min": 1.5
     },
@@ -1631,15 +1631,15 @@
       "direction": "north_Sofia",
       "weekday": "Вт",
       "hour": 11,
-      "hist_s": 1992,
+      "hist_s": 1991,
       "free_s": 1892,
-      "delay_min": 1.7
+      "delay_min": 1.6
     },
     {
       "direction": "north_Sofia",
       "weekday": "Вт",
       "hour": 12,
-      "hist_s": 1983,
+      "hist_s": 1982,
       "free_s": 1892,
       "delay_min": 1.5
     },
@@ -1655,7 +1655,7 @@
       "direction": "north_Sofia",
       "weekday": "Вт",
       "hour": 14,
-      "hist_s": 1981,
+      "hist_s": 1980,
       "free_s": 1892,
       "delay_min": 1.5
     },
@@ -1663,7 +1663,7 @@
       "direction": "north_Sofia",
       "weekday": "Вт",
       "hour": 15,
-      "hist_s": 1987,
+      "hist_s": 1986,
       "free_s": 1892,
       "delay_min": 1.6
     },
@@ -1671,17 +1671,17 @@
       "direction": "north_Sofia",
       "weekday": "Вт",
       "hour": 16,
-      "hist_s": 2004,
+      "hist_s": 2002,
       "free_s": 1892,
-      "delay_min": 1.9
+      "delay_min": 1.8
     },
     {
       "direction": "north_Sofia",
       "weekday": "Вт",
       "hour": 17,
-      "hist_s": 2022,
+      "hist_s": 2020,
       "free_s": 1892,
-      "delay_min": 2.2
+      "delay_min": 2.1
     },
     {
       "direction": "north_Sofia",
@@ -1695,7 +1695,7 @@
       "direction": "north_Sofia",
       "weekday": "Вт",
       "hour": 19,
-      "hist_s": 1975,
+      "hist_s": 1974,
       "free_s": 1892,
       "delay_min": 1.4
     },
@@ -1767,7 +1767,7 @@
       "direction": "north_Sofia",
       "weekday": "Ср",
       "hour": 4,
-      "hist_s": 1909,
+      "hist_s": 1908,
       "free_s": 1892,
       "delay_min": 0.3
     },
@@ -1775,23 +1775,23 @@
       "direction": "north_Sofia",
       "weekday": "Ср",
       "hour": 5,
-      "hist_s": 1937,
+      "hist_s": 1935,
       "free_s": 1892,
-      "delay_min": 0.8
+      "delay_min": 0.7
     },
     {
       "direction": "north_Sofia",
       "weekday": "Ср",
       "hour": 6,
-      "hist_s": 1980,
+      "hist_s": 1979,
       "free_s": 1892,
-      "delay_min": 1.5
+      "delay_min": 1.4
     },
     {
       "direction": "north_Sofia",
       "weekday": "Ср",
       "hour": 7,
-      "hist_s": 1980,
+      "hist_s": 1981,
       "free_s": 1892,
       "delay_min": 1.5
     },
@@ -1799,14 +1799,6 @@
       "direction": "north_Sofia",
       "weekday": "Ср",
       "hour": 8,
-      "hist_s": 1986,
-      "free_s": 1893,
-      "delay_min": 1.6
-    },
-    {
-      "direction": "north_Sofia",
-      "weekday": "Ср",
-      "hour": 9,
       "hist_s": 1988,
       "free_s": 1893,
       "delay_min": 1.6
@@ -1814,8 +1806,16 @@
     {
       "direction": "north_Sofia",
       "weekday": "Ср",
+      "hour": 9,
+      "hist_s": 1993,
+      "free_s": 1893,
+      "delay_min": 1.7
+    },
+    {
+      "direction": "north_Sofia",
+      "weekday": "Ср",
       "hour": 10,
-      "hist_s": 1999,
+      "hist_s": 2001,
       "free_s": 1894,
       "delay_min": 1.8
     },
@@ -1823,7 +1823,7 @@
       "direction": "north_Sofia",
       "weekday": "Ср",
       "hour": 11,
-      "hist_s": 2006,
+      "hist_s": 2007,
       "free_s": 1894,
       "delay_min": 1.9
     },
@@ -1831,7 +1831,7 @@
       "direction": "north_Sofia",
       "weekday": "Ср",
       "hour": 12,
-      "hist_s": 2003,
+      "hist_s": 2001,
       "free_s": 1894,
       "delay_min": 1.8
     },
@@ -1839,15 +1839,15 @@
       "direction": "north_Sofia",
       "weekday": "Ср",
       "hour": 13,
-      "hist_s": 1999,
+      "hist_s": 1995,
       "free_s": 1894,
-      "delay_min": 1.8
+      "delay_min": 1.7
     },
     {
       "direction": "north_Sofia",
       "weekday": "Ср",
       "hour": 14,
-      "hist_s": 1996,
+      "hist_s": 1993,
       "free_s": 1893,
       "delay_min": 1.7
     },
@@ -1863,15 +1863,15 @@
       "direction": "north_Sofia",
       "weekday": "Ср",
       "hour": 16,
-      "hist_s": 1997,
+      "hist_s": 1998,
       "free_s": 1893,
-      "delay_min": 1.7
+      "delay_min": 1.8
     },
     {
       "direction": "north_Sofia",
       "weekday": "Ср",
       "hour": 17,
-      "hist_s": 2009,
+      "hist_s": 2011,
       "free_s": 1894,
       "delay_min": 1.9
     },
@@ -1879,17 +1879,17 @@
       "direction": "north_Sofia",
       "weekday": "Ср",
       "hour": 18,
-      "hist_s": 2000,
-      "free_s": 1895,
+      "hist_s": 2002,
+      "free_s": 1894,
       "delay_min": 1.8
     },
     {
       "direction": "north_Sofia",
       "weekday": "Ср",
       "hour": 19,
-      "hist_s": 1970,
+      "hist_s": 1972,
       "free_s": 1895,
-      "delay_min": 1.2
+      "delay_min": 1.3
     },
     {
       "direction": "north_Sofia",
@@ -1959,7 +1959,7 @@
       "direction": "north_Sofia",
       "weekday": "Чет",
       "hour": 4,
-      "hist_s": 1908,
+      "hist_s": 1909,
       "free_s": 1892,
       "delay_min": 0.3
     },
@@ -1975,15 +1975,15 @@
       "direction": "north_Sofia",
       "weekday": "Чет",
       "hour": 6,
-      "hist_s": 1979,
+      "hist_s": 1980,
       "free_s": 1892,
-      "delay_min": 1.4
+      "delay_min": 1.5
     },
     {
       "direction": "north_Sofia",
       "weekday": "Чет",
       "hour": 7,
-      "hist_s": 1987,
+      "hist_s": 1990,
       "free_s": 1893,
       "delay_min": 1.6
     },
@@ -1991,17 +1991,17 @@
       "direction": "north_Sofia",
       "weekday": "Чет",
       "hour": 8,
-      "hist_s": 2004,
+      "hist_s": 2006,
       "free_s": 1894,
-      "delay_min": 1.8
+      "delay_min": 1.9
     },
     {
       "direction": "north_Sofia",
       "weekday": "Чет",
       "hour": 9,
-      "hist_s": 2002,
-      "free_s": 1894,
-      "delay_min": 1.8
+      "hist_s": 2004,
+      "free_s": 1893,
+      "delay_min": 1.9
     },
     {
       "direction": "north_Sofia",
@@ -2031,7 +2031,7 @@
       "direction": "north_Sofia",
       "weekday": "Чет",
       "hour": 13,
-      "hist_s": 1996,
+      "hist_s": 1997,
       "free_s": 1893,
       "delay_min": 1.7
     },
@@ -2039,7 +2039,7 @@
       "direction": "north_Sofia",
       "weekday": "Чет",
       "hour": 14,
-      "hist_s": 1998,
+      "hist_s": 1999,
       "free_s": 1893,
       "delay_min": 1.8
     },
@@ -2063,7 +2063,7 @@
       "direction": "north_Sofia",
       "weekday": "Чет",
       "hour": 17,
-      "hist_s": 2014,
+      "hist_s": 2015,
       "free_s": 1892,
       "delay_min": 2.0
     },
@@ -2071,15 +2071,15 @@
       "direction": "north_Sofia",
       "weekday": "Чет",
       "hour": 18,
-      "hist_s": 2001,
+      "hist_s": 2004,
       "free_s": 1892,
-      "delay_min": 1.8
+      "delay_min": 1.9
     },
     {
       "direction": "north_Sofia",
       "weekday": "Чет",
       "hour": 19,
-      "hist_s": 1971,
+      "hist_s": 1970,
       "free_s": 1892,
       "delay_min": 1.3
     },
@@ -2087,15 +2087,15 @@
       "direction": "north_Sofia",
       "weekday": "Чет",
       "hour": 20,
-      "hist_s": 1949,
+      "hist_s": 1950,
       "free_s": 1892,
-      "delay_min": 0.9
+      "delay_min": 1.0
     },
     {
       "direction": "north_Sofia",
       "weekday": "Чет",
       "hour": 21,
-      "hist_s": 1925,
+      "hist_s": 1926,
       "free_s": 1892,
       "delay_min": 0.6
     },
@@ -2159,7 +2159,7 @@
       "direction": "north_Sofia",
       "weekday": "Пет",
       "hour": 5,
-      "hist_s": 1938,
+      "hist_s": 1937,
       "free_s": 1892,
       "delay_min": 0.8
     },
@@ -2167,7 +2167,7 @@
       "direction": "north_Sofia",
       "weekday": "Пет",
       "hour": 6,
-      "hist_s": 1976,
+      "hist_s": 1975,
       "free_s": 1892,
       "delay_min": 1.4
     },
@@ -2184,7 +2184,7 @@
       "weekday": "Пет",
       "hour": 8,
       "hist_s": 1986,
-      "free_s": 1893,
+      "free_s": 1892,
       "delay_min": 1.6
     },
     {
@@ -2215,7 +2215,7 @@
       "direction": "north_Sofia",
       "weekday": "Пет",
       "hour": 12,
-      "hist_s": 1996,
+      "hist_s": 1995,
       "free_s": 1893,
       "delay_min": 1.7
     },
@@ -2223,15 +2223,15 @@
       "direction": "north_Sofia",
       "weekday": "Пет",
       "hour": 13,
-      "hist_s": 1998,
+      "hist_s": 1997,
       "free_s": 1893,
-      "delay_min": 1.8
+      "delay_min": 1.7
     },
     {
       "direction": "north_Sofia",
       "weekday": "Пет",
       "hour": 14,
-      "hist_s": 2002,
+      "hist_s": 2001,
       "free_s": 1893,
       "delay_min": 1.8
     },
@@ -2239,7 +2239,7 @@
       "direction": "north_Sofia",
       "weekday": "Пет",
       "hour": 15,
-      "hist_s": 2010,
+      "hist_s": 2008,
       "free_s": 1893,
       "delay_min": 1.9
     },
@@ -2247,15 +2247,15 @@
       "direction": "north_Sofia",
       "weekday": "Пет",
       "hour": 16,
-      "hist_s": 2021,
+      "hist_s": 2017,
       "free_s": 1894,
-      "delay_min": 2.1
+      "delay_min": 2.0
     },
     {
       "direction": "north_Sofia",
       "weekday": "Пет",
       "hour": 17,
-      "hist_s": 2028,
+      "hist_s": 2025,
       "free_s": 1893,
       "delay_min": 2.2
     },
@@ -2263,7 +2263,7 @@
       "direction": "north_Sofia",
       "weekday": "Пет",
       "hour": 18,
-      "hist_s": 2008,
+      "hist_s": 2009,
       "free_s": 1893,
       "delay_min": 1.9
     },
@@ -2287,7 +2287,7 @@
       "direction": "north_Sofia",
       "weekday": "Пет",
       "hour": 21,
-      "hist_s": 1929,
+      "hist_s": 1928,
       "free_s": 1892,
       "delay_min": 0.6
     },
@@ -2343,7 +2343,7 @@
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 4,
-      "hist_s": 1907,
+      "hist_s": 1906,
       "free_s": 1892,
       "delay_min": 0.2
     },
@@ -2359,15 +2359,15 @@
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 6,
-      "hist_s": 1918,
+      "hist_s": 1920,
       "free_s": 1892,
-      "delay_min": 0.4
+      "delay_min": 0.5
     },
     {
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 7,
-      "hist_s": 1938,
+      "hist_s": 1942,
       "free_s": 1892,
       "delay_min": 0.8
     },
@@ -2375,15 +2375,15 @@
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 8,
-      "hist_s": 1945,
-      "free_s": 1892,
+      "hist_s": 1946,
+      "free_s": 1891,
       "delay_min": 0.9
     },
     {
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 9,
-      "hist_s": 1939,
+      "hist_s": 1938,
       "free_s": 1892,
       "delay_min": 0.8
     },
@@ -2391,7 +2391,7 @@
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 10,
-      "hist_s": 1946,
+      "hist_s": 1944,
       "free_s": 1892,
       "delay_min": 0.9
     },
@@ -2399,7 +2399,7 @@
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 11,
-      "hist_s": 1953,
+      "hist_s": 1950,
       "free_s": 1892,
       "delay_min": 1.0
     },
@@ -2407,7 +2407,7 @@
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 12,
-      "hist_s": 1952,
+      "hist_s": 1950,
       "free_s": 1892,
       "delay_min": 1.0
     },
@@ -2415,9 +2415,9 @@
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 13,
-      "hist_s": 1955,
+      "hist_s": 1954,
       "free_s": 1892,
-      "delay_min": 1.1
+      "delay_min": 1.0
     },
     {
       "direction": "north_Sofia",
@@ -2431,7 +2431,7 @@
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 15,
-      "hist_s": 1961,
+      "hist_s": 1960,
       "free_s": 1892,
       "delay_min": 1.1
     },
@@ -2439,15 +2439,15 @@
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 16,
-      "hist_s": 1968,
+      "hist_s": 1967,
       "free_s": 1892,
-      "delay_min": 1.3
+      "delay_min": 1.2
     },
     {
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 17,
-      "hist_s": 1979,
+      "hist_s": 1977,
       "free_s": 1892,
       "delay_min": 1.4
     },
@@ -2455,23 +2455,23 @@
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 18,
-      "hist_s": 1973,
+      "hist_s": 1970,
       "free_s": 1892,
-      "delay_min": 1.4
+      "delay_min": 1.3
     },
     {
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 19,
-      "hist_s": 1952,
+      "hist_s": 1948,
       "free_s": 1892,
-      "delay_min": 1.0
+      "delay_min": 0.9
     },
     {
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 20,
-      "hist_s": 1936,
+      "hist_s": 1934,
       "free_s": 1892,
       "delay_min": 0.7
     },
@@ -2479,7 +2479,7 @@
       "direction": "north_Sofia",
       "weekday": "Съб",
       "hour": 21,
-      "hist_s": 1920,
+      "hist_s": 1919,
       "free_s": 1892,
       "delay_min": 0.5
     },
@@ -2543,7 +2543,7 @@
       "direction": "north_Sofia",
       "weekday": "Нед",
       "hour": 5,
-      "hist_s": 1906,
+      "hist_s": 1905,
       "free_s": 1892,
       "delay_min": 0.2
     },
@@ -2551,15 +2551,15 @@
       "direction": "north_Sofia",
       "weekday": "Нед",
       "hour": 6,
-      "hist_s": 1907,
+      "hist_s": 1908,
       "free_s": 1892,
-      "delay_min": 0.2
+      "delay_min": 0.3
     },
     {
       "direction": "north_Sofia",
       "weekday": "Нед",
       "hour": 7,
-      "hist_s": 1914,
+      "hist_s": 1916,
       "free_s": 1892,
       "delay_min": 0.4
     },
@@ -2568,22 +2568,22 @@
       "weekday": "Нед",
       "hour": 8,
       "hist_s": 1924,
+      "free_s": 1891,
+      "delay_min": 0.6
+    },
+    {
+      "direction": "north_Sofia",
+      "weekday": "Нед",
+      "hour": 9,
+      "hist_s": 1924,
       "free_s": 1892,
       "delay_min": 0.5
     },
     {
       "direction": "north_Sofia",
       "weekday": "Нед",
-      "hour": 9,
-      "hist_s": 1925,
-      "free_s": 1892,
-      "delay_min": 0.6
-    },
-    {
-      "direction": "north_Sofia",
-      "weekday": "Нед",
       "hour": 10,
-      "hist_s": 1932,
+      "hist_s": 1931,
       "free_s": 1892,
       "delay_min": 0.7
     },
@@ -2591,7 +2591,7 @@
       "direction": "north_Sofia",
       "weekday": "Нед",
       "hour": 11,
-      "hist_s": 1940,
+      "hist_s": 1939,
       "free_s": 1892,
       "delay_min": 0.8
     },
@@ -2599,7 +2599,7 @@
       "direction": "north_Sofia",
       "weekday": "Нед",
       "hour": 12,
-      "hist_s": 1942,
+      "hist_s": 1941,
       "free_s": 1892,
       "delay_min": 0.8
     },
@@ -2607,7 +2607,7 @@
       "direction": "north_Sofia",
       "weekday": "Нед",
       "hour": 13,
-      "hist_s": 1947,
+      "hist_s": 1946,
       "free_s": 1892,
       "delay_min": 0.9
     },
@@ -2623,7 +2623,7 @@
       "direction": "north_Sofia",
       "weekday": "Нед",
       "hour": 15,
-      "hist_s": 1953,
+      "hist_s": 1954,
       "free_s": 1892,
       "delay_min": 1.0
     },
@@ -2631,7 +2631,7 @@
       "direction": "north_Sofia",
       "weekday": "Нед",
       "hour": 16,
-      "hist_s": 1959,
+      "hist_s": 1961,
       "free_s": 1892,
       "delay_min": 1.1
     },
@@ -2647,7 +2647,7 @@
       "direction": "north_Sofia",
       "weekday": "Нед",
       "hour": 18,
-      "hist_s": 1969,
+      "hist_s": 1968,
       "free_s": 1892,
       "delay_min": 1.3
     },
@@ -2655,15 +2655,15 @@
       "direction": "north_Sofia",
       "weekday": "Нед",
       "hour": 19,
-      "hist_s": 1950,
+      "hist_s": 1948,
       "free_s": 1892,
-      "delay_min": 1.0
+      "delay_min": 0.9
     },
     {
       "direction": "north_Sofia",
       "weekday": "Нед",
       "hour": 20,
-      "hist_s": 1936,
+      "hist_s": 1935,
       "free_s": 1892,
       "delay_min": 0.7
     },
@@ -2671,9 +2671,9 @@
       "direction": "north_Sofia",
       "weekday": "Нед",
       "hour": 21,
-      "hist_s": 1919,
+      "hist_s": 1918,
       "free_s": 1892,
-      "delay_min": 0.5
+      "delay_min": 0.4
     },
     {
       "direction": "north_Sofia",
